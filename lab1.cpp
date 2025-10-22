@@ -1,5 +1,5 @@
 #include <iostream>
 
-int main(void) {
+int main(void) { // 123
     cout << "Hello, World!";
 }
